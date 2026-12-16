@@ -1,5 +1,5 @@
 # https://hub.docker.com/_/nextcloud
-FROM nextcloud:35.0.4-fpm-alpine@sha256:69fbeaa7474f29bbb6622588aa3df9ee2ae43a1210b87e83989f4ee157726cbd
+FROM nextcloud:35.0.4-fpm-alpine@sha256:96766af1c23fa73e4225599fb17672dc92982da7455e1a5bd618b2c1c3a45268
 
 # hadolint ignore=DL3018
 RUN apk add --no-cache bash blkid lsblk jq samba-client sudo supervisor
