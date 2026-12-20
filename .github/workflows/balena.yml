@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: balena-io/deploy-to-balena-action@09c69f298ddf47e42172c0a0399813f89a804e77 # v2.3.2
+      - uses: balena-io/deploy-to-balena-action@d016148dc7916f31ac195ce8bad22f485749c8a6 # v2.3.4
         with:
           balena_token: ${{ secrets.BALENA_API_KEY }}
           fleet: ${{ matrix.fleet }}
